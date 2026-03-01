@@ -1,0 +1,2 @@
+# Taste-of-New-York-Restaurant-Intelligence-Dashboard
+CSE student passionate about data analytics, problem-solving, and building practical tech solutions. Experienced in Python, C++, and data visualization tools, with projects involving dashboard development, automation, and algorithmic problem solving. Always exploring new technologies and creating projects that combine logic and real-world impact.
